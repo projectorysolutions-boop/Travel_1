@@ -399,3 +399,300 @@ body.admin-body {
     from { transform: translateX(100%); opacity: 0; }
     to { transform: translateX(0); opacity: 1; }
 }
+
+/* ── Mobile & Tablet Responsiveness ── */
+.mobile-header {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .view-intro h1 {
+        font-size: 2.2rem;
+    }
+    
+    .admin-layout {
+        grid-template-columns: 220px 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    body.admin-body {
+        overflow-y: hidden; /* Prevent body scroll, everything scrolls inside layout */
+        height: 100vh;
+    }
+
+    .mobile-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 1.5rem;
+        background: var(--bg-surface);
+        border-bottom: 1px solid var(--border-mid);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    .mobile-brand {
+        font-family: var(--font-serif);
+        font-weight: 700;
+        letter-spacing: 0.15em;
+        color: var(--gold);
+        font-size: 1.2rem;
+    }
+
+    .mobile-menu-btn {
+        background: none;
+        border: none;
+        color: var(--text-primary);
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+    }
+
+    .admin-layout {
+        display: flex;
+        flex-direction: column;
+        height: calc(100vh - 65px); /* Remaining height after header */
+    }
+
+    /* Off-canvas sidebar */
+    .admin-sidebar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 280px;
+        height: 100vh;
+        z-index: 1000;
+        transition: left 0.3s var(--ease-smooth);
+        border-right: 1px solid var(--border-mid);
+        padding: 2rem 1.5rem;
+        background: var(--bg-surface);
+    }
+
+    .admin-sidebar.open {
+        left: 0;
+    }
+
+    .sidebar-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.6);
+        z-index: 999;
+        display: none;
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+
+    .sidebar-overlay.active {
+        display: block;
+        opacity: 1;
+    }
+
+    .sidebar-brand {
+        margin-bottom: 3rem;
+        padding-left: 0.5rem;
+        text-align: left;
+    }
+
+    .sidebar-menu {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+        padding: 0;
+    }
+
+    .nav-btn {
+        padding: 1rem;
+        font-size: 0.9rem;
+        justify-content: flex-start;
+        display: flex;
+    }
+
+    .nav-btn svg {
+        display: block;
+    }
+
+    .menu-divider {
+        display: block;
+    }
+
+    .admin-workspace {
+        flex: 1;
+        overflow-y: auto; /* Proper scrolling for content */
+    }
+
+    .workspace-header {
+        padding: 1rem 1.5rem;
+        height: auto;
+        min-height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .header-actions {
+        align-self: flex-start;
+    }
+
+    .tab-content-container {
+        padding: 1.5rem;
+        overflow-y: visible;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .view-intro {
+        margin-bottom: 2rem;
+    }
+
+    .view-intro h1 {
+        font-size: 1.8rem;
+    }
+
+    /* Override inline grid styles in admin.html */
+    div[style*="grid-template-columns: 2fr 1fr"],
+    div[style*="grid-template-columns: 1fr 1fr"] {
+        display: flex !important;
+        flex-direction: column;
+        gap: 1.5rem !important;
+    }
+
+    .table-container {
+        overflow-x: hidden;
+        padding: 1rem !important;
+    }
+
+    .table-container[style*="padding: 3rem;"],
+    .table-container[style*="padding: 2rem;"] {
+        padding: 1rem !important;
+    }
+
+    .management-table, 
+    .management-table tbody, 
+    .management-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .management-table thead {
+        display: none;
+    }
+
+    .management-table tr.data-row {
+        display: flex;
+        flex-direction: column;
+        padding: 1rem 0;
+        border-bottom: 1px dashed var(--border-mid);
+    }
+    
+    .management-table tr.data-row:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+    
+    .management-table tr.data-row:first-child {
+        padding-top: 0;
+    }
+
+    .management-table td {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0.75rem 0 !important;
+        border-bottom: none !important;
+        text-align: left !important;
+        white-space: normal;
+        gap: 0.25rem;
+    }
+    
+    .management-table td::before {
+        font-size: 0.6rem;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        color: var(--text-muted);
+        font-weight: 700;
+        white-space: nowrap;
+        text-align: left;
+        margin-bottom: 0.25rem;
+    }
+
+    #tab-overview .management-table td:nth-child(1)::before { content: "Target"; }
+    #tab-overview .management-table td:nth-child(2)::before { content: "Lead Client"; }
+    #tab-overview .management-table td:nth-child(3)::before { content: "Status"; }
+
+    #tab-inquiries .management-table td:nth-child(1)::before { content: "Status"; }
+    #tab-inquiries .management-table td:nth-child(2)::before { content: "Principal Client"; }
+    #tab-inquiries .management-table td:nth-child(3)::before { content: "Destination Focus"; }
+    #tab-inquiries .management-table td:nth-child(4)::before { content: "Est. Budget"; }
+    #tab-inquiries .management-table td:nth-child(5)::before { content: "Management Actions"; }
+
+    #tab-clients .management-table td:nth-child(1)::before { content: "Member"; }
+    #tab-clients .management-table td:nth-child(2)::before { content: "Tier Status"; }
+    #tab-clients .management-table td:nth-child(3)::before { content: "Lifetime Expenditure"; }
+    #tab-clients .management-table td:nth-child(4)::before { content: "Last Expedition"; }
+    #tab-clients .management-table td:nth-child(5)::before { content: "Contact Record"; }
+
+    .client-cell {
+        gap: 0.75rem;
+        flex-direction: row;
+        text-align: left;
+        width: 100%;
+    }
+
+    .action-cluster {
+        width: 100%;
+        justify-content: flex-start;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.5rem;
+    }
+
+    .btn-icon-luxe {
+        width: 100%;
+        text-align: center;
+        padding: 0.75rem;
+    }
+
+    .client-avatar {
+        width: 34px;
+        height: 34px;
+        font-size: 0.75rem;
+        flex-shrink: 0;
+    }
+
+    .client-name {
+        font-size: 0.9rem;
+        margin-bottom: 0.1rem;
+    }
+
+    .client-sub {
+        font-size: 0.7rem;
+        line-height: 1.2;
+    }
+
+    .modal-content {
+        padding: 1.5rem;
+        margin: 1rem;
+        width: 100%;
+        max-width: none;
+    }
+    
+    .modal-content h2 {
+        font-size: 1.5rem !important;
+        margin-bottom: 1rem !important;
+    }
+    
+    .modal-content div[style*="grid-template-columns: 1fr 1fr"] {
+        display: flex !important;
+        flex-direction: column;
+        gap: 1rem !important;
+    }
+}

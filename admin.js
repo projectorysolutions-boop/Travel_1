@@ -6,7 +6,38 @@ document.addEventListener('DOMContentLoaded', () => {
     initTabNavigation();
     initRowInteraction();
     animateStats();
+    initMobileMenu();
 });
+
+/**
+ * Mobile Menu Logic
+ */
+function initMobileMenu() {
+    const menuToggle = document.getElementById('mobile-menu-toggle');
+    const sidebar = document.getElementById('admin-sidebar');
+    const overlay = document.getElementById('sidebar-overlay');
+
+    if (menuToggle && sidebar && overlay) {
+        function toggleMenu() {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = sidebar.classList.contains('open') ? 'hidden' : '';
+        }
+
+        menuToggle.addEventListener('click', toggleMenu);
+        overlay.addEventListener('click', toggleMenu);
+        
+        // Close menu when a navigation item is clicked
+        const navBtns = sidebar.querySelectorAll('.nav-btn');
+        navBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                if(window.innerWidth <= 768 && sidebar.classList.contains('open')) {
+                    toggleMenu();
+                }
+            });
+        });
+    }
+}
 
 /**
  * Tab Switching Logic
