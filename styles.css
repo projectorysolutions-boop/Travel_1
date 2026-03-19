@@ -1,9 +1,9 @@
 /* ==============================================================
-   VQuint Expeditions — styles.css
-   Palette: Pearl White #FBFBF9 · Navy #111827 · Gold #D4AF37
+   VQuint Expeditions â€” styles.css
+   Palette: Pearl White #FBFBF9 Â· Navy #111827 Â· Gold #D4AF37
    ============================================================== */
 
-/* ── 0. Custom Properties ──────────────────────────────────────── */
+/* â”€â”€ 0. Custom Properties â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 :root {
   --pearl:       #FBFBF9;
   --navy:        #111827;
@@ -27,7 +27,7 @@
   --gutter:      clamp(1.5rem, 5vw, 5rem);
 }
 
-/* ── 1. Reset & Base ────────────────────────────────────────────── */
+/* â”€â”€ 1. Reset & Base â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -73,7 +73,7 @@ button {
   font: inherit;
 }
 
-/* ── 2. Utility ─────────────────────────────────────────────────── */
+/* â”€â”€ 2. Utility â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .section-tag {
   font-family: var(--font-sans);
   font-size: 0.65rem;
@@ -97,7 +97,7 @@ button {
   font-weight: 400;
 }
 
-/* ── 3. Fade-in Scroll Animation ───────────────────────────────── */
+/* â”€â”€ 3. Fade-in Scroll Animation â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .fade-in {
   opacity: 0;
   transform: translateY(40px);
@@ -115,7 +115,7 @@ button {
 .expertise-item:nth-child(2).fade-in { transition-delay: 0.15s; }
 .expertise-item:nth-child(3).fade-in { transition-delay: 0.30s; }
 
-/* ── 4. Navigation ──────────────────────────────────────────────── */
+/* â”€â”€ 4. Navigation â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 #site-header {
   position: fixed;
   top: 0;
@@ -226,7 +226,7 @@ button {
 .nav-toggle.open span:nth-child(2) { opacity: 0; }
 .nav-toggle.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
 
-/* ── 5. Hero ────────────────────────────────────────────────────── */
+/* â”€â”€ 5. Hero â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 #hero {
   position: relative;
   width: 100%;
@@ -381,7 +381,7 @@ button {
   100% { top: 70px; opacity: 0; }
 }
 
-/* ── 6. Marquee Ribbon ──────────────────────────────────────────── */
+/* â”€â”€ 6. Marquee Ribbon â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .marquee-ribbon {
   background: var(--navy);
   padding: 1rem 0;
@@ -418,7 +418,7 @@ button {
   to   { transform: translateX(-50%); }
 }
 
-/* ── 7. Destinations — Bento Grid ───────────────────────────────── */
+/* â”€â”€ 7. Destinations â€” Bento Grid â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 #destinations {
   padding: clamp(5rem, 10vh, 9rem) var(--gutter);
   max-width: var(--max-w);
@@ -436,25 +436,25 @@ button {
   gap: 1rem;
 }
 
-/* Large card spans 2 cols × 2 rows */
+/* Large card spans 2 cols Ã— 2 rows */
 .bento-large {
   grid-column: 1 / 3;
   grid-row: 1 / 3;
 }
 
-/* Portrait card — tall, right top */
+/* Portrait card â€” tall, right top */
 .bento-portrait {
   grid-column: 3 / 4;
   grid-row: 1 / 2;
 }
 
-/* Landscape card — right bottom */
+/* Landscape card â€” right bottom */
 .bento-landscape {
   grid-column: 3 / 4;
   grid-row: 2 / 3;
 }
 
-/* ── Card Base ── */
+/* â”€â”€ Card Base â”€â”€ */
 .bento-card {
   position: relative;
   overflow: hidden;
@@ -585,7 +585,7 @@ button {
   color: var(--pearl);
 }
 
-/* ── 8. Pull-Quote ──────────────────────────────────────────────── */
+/* â”€â”€ 8. Pull-Quote â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 #pull-quote {
   background: var(--navy);
   padding: clamp(4rem, 8vh, 7rem) var(--gutter);
@@ -630,7 +630,7 @@ blockquote cite {
   font-style: normal;
 }
 
-/* ── 9. Expertise ───────────────────────────────────────────────── */
+/* â”€â”€ 9. Expertise â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 #expertise {
   padding: clamp(5rem, 10vh, 9rem) var(--gutter);
   background: var(--pearl);
@@ -708,7 +708,7 @@ blockquote cite {
   max-width: 48ch;
 }
 
-/* ── 10. Stats Strip ────────────────────────────────────────────── */
+/* â”€â”€ 10. Stats Strip â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .stats-strip {
   background: var(--sand);
   padding: clamp(3rem, 5vh, 4.5rem) var(--gutter);
@@ -756,7 +756,7 @@ blockquote cite {
   flex-shrink: 0;
 }
 
-/* ── 11. Concierge Form ─────────────────────────────────────────── */
+/* â”€â”€ 11. Concierge Form â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 #concierge {
   padding: clamp(5rem, 10vh, 9rem) var(--gutter);
   background: #F7F4EE;
@@ -820,6 +820,7 @@ blockquote cite {
   outline: none;
   transition: border-color var(--transition);
   -webkit-appearance: none;
+  appearance: none;
   border-radius: 0;
 }
 
@@ -948,7 +949,7 @@ blockquote cite {
   letter-spacing: 0.02em;
 }
 
-/* ── 12. Footer ─────────────────────────────────────────────────── */
+/* â”€â”€ 12. Footer â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 #site-footer {
   background: var(--navy);
   color: var(--pearl);
@@ -1054,7 +1055,7 @@ blockquote cite {
   color: rgba(251, 251, 249, 0.2);
 }
 
-/* ── 13. Responsive ─────────────────────────────────────────────── */
+/* â”€â”€ 13. Responsive â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 /* Tablet */
 @media (max-width: 1024px) {
@@ -1186,9 +1187,8 @@ blockquote cite {
     grid-template-columns: 1fr;
   }
 }
-<<<<<<< HEAD
 
-/* -- 12. Private Aviation � VQuint Air --------------------------- */
+/* -- 12. Private Aviation — VQuint Air --------------------------- */
 #aviation {
   padding: clamp(5rem, 10vh, 9rem) var(--gutter);
   background: var(--navy);
@@ -1282,7 +1282,7 @@ blockquote cite {
   text-transform: uppercase;
 }
 
-/* -- 13. The Journal � Editorial Grid ----------------------------- */
+/* -- 13. The Journal — Editorial Grid ----------------------------- */
 #journal {
   padding: clamp(5rem, 10vh, 9rem) var(--gutter);
   max-width: var(--max-w);
@@ -1344,6 +1344,7 @@ blockquote cite {
   color: var(--charcoal);
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -1369,7 +1370,16 @@ blockquote cite {
 @media (max-width: 1024px) {
   .aviation-inner {
     grid-template-columns: 1fr;
-    gap: 4rem;
+    gap: 3rem;
+  }
+  .aviation-content {
+    text-align: left;
+  }
+  .aviation-features {
+    align-items: flex-start;
+  }
+  .aviation-features li {
+    padding-left: 1.25rem;
   }
   .journal-grid {
     grid-template-columns: 1fr 1fr;
@@ -1384,6 +1394,9 @@ blockquote cite {
     position: static;
     margin-top: 1rem;
     display: inline-block;
+  }
+  .aviation-inner {
+    padding: 3rem var(--gutter);
   }
 }
 
@@ -1440,5 +1453,4 @@ blockquote cite {
   background-color: var(--pearl);
   color: var(--navy);
 }
-=======
->>>>>>> 3ee675ee969cc55336e701f35c5a340f75085ade
+
