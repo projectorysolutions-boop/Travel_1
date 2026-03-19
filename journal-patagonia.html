@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patagonia Exploration | VQuint Journal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .article-hero { height: 75vh; position: relative; overflow: hidden; }
+        .article-hero img { transform: scale(1.1); filter: contrast(1.1); }
+        
+        .article-content { max-width: 850px; margin: -150px auto 100px; background: #ffffff; padding: 6rem; position: relative; z-index: 2; box-shadow: 0 50px 100px rgba(0,0,0,0.1); border-radius: 4px; }
+        
+        .article-title { font-family: var(--font-serif); font-size: 4rem; margin-bottom: 2.5rem; line-height: 1.1; color: #0f172a; }
+        
+        .article-body p { margin-bottom: 2rem; font-size: 1.15rem; line-height: 1.9; color: #334155; }
+        
+        .pull-quote { margin: 4rem -6rem; padding: 3rem; background: #f1f5f9; border-left: 4px solid #3b82f6; font-family: var(--font-serif); font-style: italic; font-size: 1.8rem; line-height: 1.4; color: #0f172a; position: relative; }
+        .pull-quote::before { content: '❄'; position: absolute; top: -1.5rem; left: 1rem; font-size: 4rem; color: #3b82f6; opacity: 0.2; }
+        
+        .article-subhead { font-family: var(--font-serif); font-size: 2.2rem; margin: 4rem 0 2rem; color: #0f172a; }
+        
+        .article-meta-long { display: flex; gap: 3rem; margin-bottom: 4rem; padding-bottom: 2rem; border-bottom: 1px solid #e2e8f0; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.2em; color: #3b82f6; }
+        
+        .back-nav { padding: 3rem var(--gutter); position: absolute; z-index: 10; }
+        .back-nav a { font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; color: white; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 5px; transition: 0.3s; }
+        .back-nav a:hover { border-color: #3b82f6; color: #3b82f6; }
+
+        @media (max-width: 768px) {
+            .article-content { padding: 3rem 2rem; margin-top: -50px; }
+            .article-title { font-size: 2.8rem; }
+            .pull-quote { margin: 3rem 0; padding: 2rem; font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="back-nav">
+        <a href="index.html">← Back to Journal</a>
+    </nav>
+    <header class="article-hero">
+        <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=2000&q=85" alt="Patagonia" style="width: 100%; height: 100%; object-fit: cover;">
+    </header>
+    <main class="article-content">
+        <div class="article-meta-long">
+            <span>Expedition Report</span>
+            <span>Terrain Focus</span>
+            <span>Winter 2026</span>
+        </div>
+        
+        <p class="section-tag" style="margin-bottom: 1rem;">Adventure · 12 Minute Read</p>
+        <h1 class="article-title">Patagonia: Surviving the Edge of the Known World</h1>
+        
+        <div class="article-body">
+            <p>There are very few places remaining on this planet where the wild feels truly unconquered, where the map feels like a mere suggestion rather than a definitive guide. Patagonia, with its towering granite spires, blue-tinged glaciers, and winds that can strip the paint from a vehicle, is undeniably one of them.</p>
+            
+            <p>Located at the southernmost tip of the Americas, this region demands a certain level of humility from anyone who dares to traverse its landscape. The weather here is not just an environmental factor; it is an active, living participant in your journey. We have seen storms roll in from the Pacific with a horizontal velocity that defies physics, only to be followed by a sky so blue it feels like a trick of the eye.</p>
+
+            <div class="pull-quote">
+                In Patagonia, you don't conquer the peaks; the peaks allow you to exist in their presence for a fleeting, terrifying moment.
+            </div>
+
+            <h2 class="article-subhead">The Indigo Giants</h2>
+            <p>Our recent journey concentrated on the Southern Andes, moving through the remote estancias of the interior where the "gauchos" still herd cattle in the same manner their grandfathers did. But the focus of our lenses was the ice. To stand before a calving glacier like the Perito Moreno is to witness the slow-motion destruction of an ancient world. The sound of the ice cracking is like a rifle shot, followed by a roar that vibrates in your chest.</p>
+            
+            <p>Logistics in this environment are a masterclass in risk management. Our VQuint field team utilized satellite-linked overland vehicles specifically modified for the high-alkaline dust of the steppe and the deep slush of the mountain passes. Every liter of fuel, every pound of provisions, had to be accounted for with surgical precision. There are no convenience stores at the edge of the world.</p>
+
+            <p>As we moved deeper into the wilderness, the feeling of isolation became our closest companion. One evening, camped near the base of Mount Fitz Roy, we realized we were the only humans within a fifty-mile radius. The silence was absolute, broken only by the occasional cry of a condor circling high above the granite peaks. In that isolation, there is a profound clarity that modern life systematically destroys.</p>
+
+            <p>Patagonia is not for everyone. It is for the traveler who finds peace in adversity, who prefers the sting of the wind to the comfort of the lounge. It is for those who understand that the most memorable journeys are the ones where you are forced to contend with forces much larger than yourself. We are already planning our return to the Southern Andes. Will you be among those brave enough to look over the edge?</p>
+        </div>
+    </main>
+    
+    <footer class="footer" style="padding: 100px var(--gutter); background: #0f172a; color: white; text-align: center;">
+        <p style="font-size: 0.7rem; letter-spacing: 0.4em; text-transform: uppercase; color: #3b82f6;">A VQuint High-Altitude Report</p>
+    </footer>
+</body>
+</html>

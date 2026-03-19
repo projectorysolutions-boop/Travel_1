@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wabi-Sabi in Kyoto | VQuint Journal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .article-hero { height: 75vh; position: relative; overflow: hidden; }
+        .article-hero img { transform: scale(1.1); filter: brightness(0.8); }
+        
+        .article-content { max-width: 850px; margin: -150px auto 100px; background: #fffcf8; padding: 6rem; position: relative; z-index: 2; box-shadow: 0 50px 100px rgba(0,0,0,0.08); border-radius: 4px; }
+        
+        .article-title { font-family: var(--font-serif); font-size: 4rem; margin-bottom: 2.5rem; line-height: 1.1; color: #1a202c; }
+        
+        .article-body p { margin-bottom: 2rem; font-size: 1.15rem; line-height: 1.9; color: #4a5568; }
+        
+        .pull-quote { margin: 4rem -6rem; padding: 3rem; background: #fdf2f2; border-left: 4px solid #c53030; font-family: var(--font-serif); font-style: italic; font-size: 1.8rem; line-height: 1.4; color: #1a202c; position: relative; }
+        .pull-quote::before { content: '侘'; position: absolute; top: -1.5rem; left: 1rem; font-size: 5rem; color: #c53030; opacity: 0.1; }
+        
+        .article-subhead { font-family: var(--font-serif); font-size: 2.2rem; margin: 4rem 0 2rem; color: #1a202c; }
+        
+        .article-meta-long { display: flex; gap: 3rem; margin-bottom: 4rem; padding-bottom: 2rem; border-bottom: 1px solid #e2e8f0; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.2em; color: #9b2c2c; }
+        
+        .back-nav { padding: 3rem var(--gutter); position: absolute; z-index: 10; }
+        .back-nav a { font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; color: white; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 5px; transition: 0.3s; }
+        .back-nav a:hover { border-color: var(--gold); color: var(--gold); }
+
+        @media (max-width: 768px) {
+            .article-content { padding: 3rem 2rem; margin-top: -50px; }
+            .article-title { font-size: 2.8rem; }
+            .pull-quote { margin: 3rem 0; padding: 2rem; font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="back-nav">
+        <a href="index.html">← Back to Journal</a>
+    </nav>
+    <header class="article-hero">
+        <img src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=2000&q=85" alt="Kyoto temple" style="width: 100%; height: 100%; object-fit: cover;">
+    </header>
+    <main class="article-content">
+        <div class="article-meta-long">
+            <span>Special Report</span>
+            <span>Kyoto Series</span>
+            <span>Autumn 2025</span>
+        </div>
+        
+        <p class="section-tag" style="margin-bottom: 1rem;">Philosophy · 6 Minute Read</p>
+        <h1 class="article-title">The Art of Wabi-Sabi: Finding the Eternal in the Impermanent</h1>
+        
+        <div class="article-body">
+            <p>In the high, cedar-lined hills surrounding Kyoto, there exists a concept that transcends simple aesthetics and enters the realm of the spiritual. Wabi-sabi—the profound appreciation of the imperfect, the impermanent, and the incomplete—is woven into the very fabric of the city’s ancient temples, its moss-laden gardens, and the silent tea rooms of the Gion district.</p>
+            
+            <p>To witness the falling of a single cherry blossom onto the surface of a weathered koi pond, or to trace the deliberate cracks in a kintsugi-repaired tea bowl, is to participate in a philosophy that dates back over seven centuries. It is a rejection of the modern world's obsession with sterile perfection and mass-produced uniformity.</p>
+
+            <div class="pull-quote">
+                Nothing lasts, nothing is finished, and nothing is perfect. In this realization, we find the truest form of serenity.
+            </div>
+
+            <h2 class="article-subhead">The Moss and the Stone</h2>
+            <p>Our curation of the Kyoto experience focuses on this quiet mindfulness. We avoid the neon glare of the modern downtown, instead guiding our guests to mountain retreats where the walls are made of cedar and thin "shoji" paper, designed to prioritize natural textures and absolute stillness. Here, the only calendar that matters is the shifting color of the maple leaves.</p>
+            
+            <p>We spent several mornings with a third-generation landscape architect at the Saihō-ji temple, known more informally as the Moss Temple. He explained that many of the 120 varieties of moss present in the garden were not "planted" in the traditional sense, but allowed to emerge over decades as the forest floor dictated. It is a masterclass in controlled chaos, a garden that manages to be both perfectly manicured and hauntingly wild.</p>
+
+            <p>Inside the tea room, the "chado" or Way of Tea, reaches its zenith. The ritual is not about the consumption of matcha, but about the shared moment of presence between host and guest. The utensils used are often centuries old, their value lying not in their monetary worth, but in the "age-glow" or "sabi" they have acquired through generations of human contact.</p>
+
+            <p>To travel through Kyoto with VQuint is to slow one's pulse to the beat of a temple bell. It is to understand that the most beautiful things in life are often the ones that are fading before our eyes. We encourage you to look closer at the weathered gate, the mossy path, and the asymmetry of the tea room. There, in the imperfection, you will find the eternal.</p>
+        </div>
+    </main>
+    
+    <footer class="footer" style="padding: 100px var(--gutter); background: #1a202c; color: white; text-align: center;">
+        <p style="font-size: 0.7rem; letter-spacing: 0.4em; text-transform: uppercase; color: #c53030;">A VQuint Philosophical Inquiry</p>
+    </footer>
+</body>
+</html>

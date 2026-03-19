@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VQuint Console — Global Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+    <div class="admin-layout">
+        <aside class="admin-sidebar">
+            <div class="sidebar-brand">
+                <span class="brand-name">VQUINT</span>
+                <span class="brand-tag">Management Portal</span>
+            </div>
+            
+            <nav class="sidebar-menu">
+                <button class="nav-btn active" data-tab="overview">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                    Operations Overview
+                </button>
+                <button class="nav-btn" data-tab="inquiries">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                    Travel Inquiries
+                    <span class="badge-count">12</span>
+                </button>
+                <button class="nav-btn" data-tab="clients">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    Client Directory
+                </button>
+                <div class="menu-divider"></div>
+                <button class="nav-btn" data-tab="settings">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                    Portal Settings
+                </button>
+            </nav>
+        </aside>
+
+        <main class="admin-workspace">
+            <header class="workspace-header">
+                <div class="header-breadcrumb">
+                    <span class="crumb">VQuint Console</span>
+                    <span class="crumb-sep">/</span>
+                    <span class="crumb-active" id="active-tab-title">Operations Overview</span>
+                </div>
+                <div class="header-actions">
+                    <a href="index.html" class="exit-link">Exit Console</a>
+                </div>
+            </header>
+
+            <div class="tab-content-container">
+                <!-- Overview Tab: Summary Dashboard -->
+                <section class="tab-content active" id="tab-overview">
+                    <div class="view-intro">
+                        <h1>Business Intelligence</h1>
+                        <p>High-level performance metrics and critical alerts across your global network.</p>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <span class="stat-label">Projected Revenue</span>
+                            <div class="stat-value">$12.4M</div>
+                            <span class="stat-trend trend-up">↑ 14.2% from Q3</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Active Expeditions</span>
+                            <div class="stat-value">28</div>
+                            <span class="stat-trend">Global Logistics Live</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Client Conversion</span>
+                            <div class="stat-value">18.5%</div>
+                            <span class="stat-trend trend-up">↑ 2.1% week over week</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Waitlist Depth</span>
+                            <div class="stat-value">142</div>
+                            <span class="stat-trend">Tier 1 & 2 Priority</span>
+                        </div>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem;">
+                        <div class="table-container">
+                            <div style="padding: 1.5rem 2rem; border-bottom: 1px solid var(--border-mid); display: flex; justify-content: space-between; align-items: center;">
+                                <h3 style="font-size: 0.9rem; letter-spacing: 0.1em; text-transform: uppercase;">Recent High-Priority Inquiries</h3>
+                                <button class="nav-btn" style="padding: 0; font-size: 0.7rem; color: var(--gold);" onclick="document.querySelector('[data-tab=inquiries]').click()">View All Inquiries →</button>
+                            </div>
+                            <table class="management-table">
+                                <thead>
+                                    <tr>
+                                        <th>Target</th>
+                                        <th>Lead Client</th>
+                                        <th style="text-align: right;">Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="data-row">
+                                        <td>Amalfi Coast</td>
+                                        <td>Lord Alistair Sterling</td>
+                                        <td style="text-align: right;"><span class="status-pill pending">Pending Analysis</span></td>
+                                    </tr>
+                                    <tr class="data-row">
+                                        <td>Kyoto</td>
+                                        <td>Elena Rodriguez</td>
+                                        <td style="text-align: right;"><span class="status-pill approved">Authorized</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="table-container" style="padding: 2rem;">
+                            <h3 style="font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1.5rem;">System Health</h3>
+                            <div style="display: flex; flex-direction: column; gap: 1rem;">
+                                <div style="display: flex; justify-content: space-between; font-size: 0.8rem;">
+                                    <span style="color: var(--text-secondary);">Logistics Link</span>
+                                    <span style="color: var(--status-success);">Active</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; font-size: 0.8rem;">
+                                    <span style="color: var(--text-secondary);">Fleet API</span>
+                                    <span style="color: var(--status-success);">Stable</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; font-size: 0.8rem;">
+                                    <span style="color: var(--text-secondary);">Security Audit</span>
+                                    <span style="color: var(--text-secondary);">Verified (6h ago)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Inquiries Tab: Deep Management -->
+                <section class="tab-content" id="tab-inquiries">
+                    <div class="view-intro">
+                        <h1>Inquiry Management</h1>
+                        <p>Comprehensive queue of incoming travel applications. Curate, approve, or refine bespoke requests.</p>
+                    </div>
+
+                    <div class="table-container">
+                        <table class="management-table">
+                            <thead>
+                                <tr>
+                                    <th>Status</th>
+                                    <th>Principal Client</th>
+                                    <th>Destination Focus</th>
+                                    <th>Est. Budget</th>
+                                    <th style="text-align: right;">Management Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="inquiry-grid">
+                                <tr class="data-row">
+                                    <td><span class="status-pill pending">Pending Analysis</span></td>
+                                    <td>
+                                        <div class="client-cell">
+                                            <div class="client-avatar">LS</div>
+                                            <div>
+                                                <span class="client-name">Lord Alistair Sterling</span>
+                                                <span class="client-sub">Tier 1 Elite · Heritage Member</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Amalfi Coast (Private Villa)</td>
+                                    <td>$450,000</td>
+                                    <td>
+                                        <div class="action-cluster">
+                                            <button class="btn-icon-luxe" onclick="updateRowStatus(this, 'Approved')">Approve</button>
+                                            <button class="btn-icon-luxe reject" onclick="updateRowStatus(this, 'Rejected')">Reject</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="data-row">
+                                    <td><span class="status-pill approved">Authorized</span></td>
+                                    <td>
+                                        <div class="client-cell">
+                                            <div class="client-avatar">ER</div>
+                                            <div>
+                                                <span class="client-name">Elena Rodriguez</span>
+                                                <span class="client-sub">Corporate Executive · New Member</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Kyoto (Temple Retreat)</td>
+                                    <td>$285,000</td>
+                                    <td>
+                                        <div class="action-cluster">
+                                            <button class="btn-icon-luxe" onclick="updateRowStatus(this, 'Approved')">Approve</button>
+                                            <button class="btn-icon-luxe reject" onclick="updateRowStatus(this, 'Rejected')">Reject</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="data-row">
+                                    <td><span class="status-pill pending">In Review</span></td>
+                                    <td>
+                                        <div class="client-cell">
+                                            <div class="client-avatar">MC</div>
+                                            <div>
+                                                <span class="client-name">Michael Chen</span>
+                                                <span class="client-sub">Family Office · Tier 2 Member</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Patagonian Wilds</td>
+                                    <td>$195,000</td>
+                                    <td>
+                                        <div class="action-cluster">
+                                            <button class="btn-icon-luxe" onclick="updateRowStatus(this, 'Approved')">Approve</button>
+                                            <button class="btn-icon-luxe reject" onclick="updateRowStatus(this, 'Rejected')">Reject</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Clients Tab: Detailed Repository -->
+                <section class="tab-content" id="tab-clients">
+                    <div class="view-intro">
+                        <h1>Client Repository</h1>
+                        <p>Complete accredited member archives spanning active, past, and waitlisted dossiers.</p>
+                    </div>
+
+                    <div class="stats-grid" style="margin-bottom: 3rem;">
+                        <div class="stat-card">
+                            <span class="stat-label">Total Accredited</span>
+                            <div class="stat-value">842</div>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Tier 1 Active</span>
+                            <div class="stat-value">48</div>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Membership Applications</span>
+                            <div class="stat-value">124</div>
+                        </div>
+                    </div>
+
+                    <div class="table-container">
+                        <table class="management-table">
+                            <thead>
+                                <tr>
+                                    <th>Member</th>
+                                    <th>Tier Status</th>
+                                    <th>Lifetime Expenditure</th>
+                                    <th>Last Expedition</th>
+                                    <th style="text-align: right;">Contact Record</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="data-row">
+                                    <td>
+                                        <div class="client-cell">
+                                            <div class="client-avatar">JS</div>
+                                            <div>
+                                                <span class="client-name">Jameson Sterling</span>
+                                                <span class="client-sub">j.sterling@sterling-heritage.com</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="status-pill approved">Tier 1 Gold</span></td>
+                                    <td>$2.4M</td>
+                                    <td>Namibian Sands (2025)</td>
+                                    <td style="text-align: right;"><button class="btn-icon-luxe">Dossier</button></td>
+                                </tr>
+                                <tr class="data-row">
+                                    <td>
+                                        <div class="client-cell">
+                                            <div class="client-avatar">AV</div>
+                                            <div>
+                                                <span class="client-name">Adrienne Voss</span>
+                                                <span class="client-sub">a.voss@voss-global.co</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="status-pill approved">Tier 1 Elite</span></td>
+                                    <td>$5.1M</td>
+                                    <td>Arctic Circle (2024)</td>
+                                    <td style="text-align: right;"><button class="btn-icon-luxe">Dossier</button></td>
+                                </tr>
+                                <tr class="data-row">
+                                    <td>
+                                        <div class="client-cell">
+                                            <div class="client-avatar">TH</div>
+                                            <div>
+                                                <span class="client-name">Thorne Henderson</span>
+                                                <span class="client-sub">t.henderson@th-ventures.net</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="status-pill pending">Tier 2</span></td>
+                                    <td>$840k</td>
+                                    <td>Provence Harvest (2025)</td>
+                                    <td style="text-align: right;"><button class="btn-icon-luxe">Dossier</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+                
+                <!-- Settings Tab: Operational Configuration -->
+                <section class="tab-content" id="tab-settings">
+                    <div class="view-intro">
+                        <h1>Operational Parameters</h1>
+                        <p>Configure client discretion levels, global logistics gateways, and member accreditation logic.</p>
+                    </div>
+
+                    <div class="table-container" style="padding: 3rem;">
+                        <div style="max-width: 600px;">
+                            <h3 style="font-size: 1.1rem; font-family: var(--font-serif); margin-bottom: 2rem;">Discretion & Privacy</h3>
+                            <div style="margin-bottom: 2rem;">
+                                <label style="display: block; font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; margin-bottom: 0.5rem;">Manifest Visibility</label>
+                                <select style="width: 100%; padding: 0.75rem; background: var(--bg-elevated); border: 1px solid var(--border-mid); color: white; border-radius: 4px;">
+                                    <option>Standard Discretion (Verified Internal Only)</option>
+                                    <option>High-Priority Masking (Anonymized Manifests)</option>
+                                    <option>Total Sequestration (Manual Record Only)</option>
+                                </select>
+                            </div>
+
+                            <h3 style="font-size: 1.1rem; font-family: var(--font-serif); margin-bottom: 2rem; margin-top: 4rem;">Accreditation Logic</h3>
+                            <div style="margin-bottom: 2rem;">
+                                <label style="display: block; font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; margin-bottom: 0.5rem;">Vetting Threshold</label>
+                                <select style="width: 100%; padding: 0.75rem; background: var(--bg-elevated); border: 1px solid var(--border-mid); color: white; border-radius: 4px;">
+                                    <option>Manual Council Review (Recommended)</option>
+                                    <option>Tier 1 Partner Referral Only</option>
+                                    <option>Invitational Only (Locked)</option>
+                                </select>
+                            </div>
+
+                            <h3 style="font-size: 1.1rem; font-family: var(--font-serif); margin-bottom: 2rem; margin-top: 4rem;">External Gateways</h3>
+                            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <div>
+                                        <span style="display: block; font-size: 0.9rem;">Private Fleet Sync</span>
+                                        <span style="font-size: 0.75rem; color: var(--text-muted);">Real-time aircraft and yacht charter availability</span>
+                                    </div>
+                                    <input type="checkbox" checked>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <div>
+                                        <span style="display: block; font-size: 0.9rem;">Global Security Detail Link</span>
+                                        <span style="font-size: 0.75rem; color: var(--text-muted);">Direct interface with pre-cleared protection vendors</span>
+                                    </div>
+                                    <input type="checkbox" checked>
+                                </div>
+                            </div>
+
+                            <button class="btn-icon-luxe" style="margin-top: 4rem; padding: 1rem 3rem; background: var(--gold); color: black; font-weight: 700;">Update Operational Protocol</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Detail Modal -->
+    <div id="detail-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeModal()">×</button>
+            <div class="modal-body">
+                <p class="section-tag" style="color: var(--gold); margin-bottom: 1rem;">Protocol: Inquiry Detail</p>
+                <h2 id="modal-client-name" style="font-family: var(--font-serif); font-size: 2.5rem; margin-bottom: 2rem;">-</h2>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                    <div>
+                        <span class="stat-label">Destination</span>
+                        <p id="modal-dest" style="font-size: 1.1rem; margin-top: 0.5rem;">-</p>
+                    </div>
+                    <div>
+                        <span class="stat-label">Logistics Tier</span>
+                        <p style="font-size: 1.1rem; margin-top: 0.5rem; color: var(--gold);">Ultra-Premium Private</p>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 3rem;">
+                    <span class="stat-label">Member Preferences & Briefing</span>
+                    <p id="modal-notes" style="margin-top: 1rem; color: var(--text-secondary); line-height: 1.8;">
+                        Client requires absolute confidentiality and pre-cleared tarmac access. Specific dietary focus on seasonal locally sourced produce. Preference for silent architecture and remote elevations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast-container"></div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Silent Canals | VQuint Journal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .article-hero { height: 75vh; position: relative; overflow: hidden; }
+        .article-hero img { transform: scale(1.1); filter: brightness(0.9); }
+        
+        .article-content { max-width: 850px; margin: -150px auto 100px; background: white; padding: 6rem; position: relative; z-index: 2; box-shadow: 0 50px 100px rgba(0,0,0,0.08); border-radius: 4px; }
+        
+        .article-title { font-family: var(--font-serif); font-size: 4rem; margin-bottom: 2.5rem; line-height: 1.1; color: var(--navy); }
+        
+        .article-body p { margin-bottom: 2rem; font-size: 1.15rem; line-height: 1.9; color: #334155; }
+        
+        .pull-quote { margin: 4rem -6rem; padding: 3rem; background: #f8fafc; border-left: 4px solid var(--gold); font-family: var(--font-serif); font-style: italic; font-size: 1.8rem; line-height: 1.4; color: var(--navy); position: relative; }
+        .pull-quote::before { content: '"'; position: absolute; top: -1rem; left: 1rem; font-size: 6rem; color: var(--gold); opacity: 0.2; }
+        
+        .article-subhead { font-family: var(--font-serif); font-size: 2.2rem; margin: 4rem 0 2rem; color: var(--navy); }
+        
+        .article-meta-long { display: flex; gap: 3rem; margin-bottom: 4rem; padding-bottom: 2rem; border-bottom: 1px solid #e2e8f0; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gold); }
+        
+        .back-nav { padding: 3rem var(--gutter); position: absolute; z-index: 10; }
+        .back-nav a { font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; color: white; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 5px; transition: 0.3s; }
+        .back-nav a:hover { border-color: var(--gold); color: var(--gold); }
+
+        @media (max-width: 768px) {
+            .article-content { padding: 3rem 2rem; margin-top: -50px; }
+            .article-title { font-size: 2.8rem; }
+            .pull-quote { margin: 3rem 0; padding: 2rem; font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="back-nav">
+        <a href="index.html">← Back to Journal</a>
+    </nav>
+    <header class="article-hero">
+        <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=2000&q=85" alt="Venice" style="width: 100%; height: 100%; object-fit: cover;">
+    </header>
+    <main class="article-content">
+        <div class="article-meta-long">
+            <span>Volume IV</span>
+            <span>Edition II</span>
+            <span>January 2026</span>
+        </div>
+        
+        <p class="section-tag" style="margin-bottom: 1rem;">Cultural Expedition · 8 Minute Read</p>
+        <h1 class="article-title">The Silent Canals: Venice in the Pearlescent Mist</h1>
+        
+        <div class="article-body">
+            <p>Venice is a city that belongs to the water, but in the height of the summer season, it often feels as though it belongs to the ephemeral crowds. To truly understand the Serpent of the Adriatic, one must visit when the Adriatic mist settles over the Grand Canal, and the echoes of distant footsteps on stone bridges are the only sound to pierce the damp, heavy air.</p>
+            
+            <p>During the winter months, the light in Venice takes on a pearlescent, almost otherworldly quality. It reflects off the damp Istrian marble of the palazzos and the shifting, indigo tides with a subdued brilliance that no photograph can truly capture. It is in this profound silence that the city’s true guardians—the mask makers, the glass blowers of Murano, and the lace weavers of Burano—reclaim their ancestral pace.</p>
+
+            <div class="pull-quote">
+                The city reveals itself not in the brightness of the sun, but in the shadows of the "sottoporteghi" where history breathes in the damp salt air.
+            </div>
+
+            <h2 class="article-subhead">A Ritual of Fog and Stone</h2>
+            <p>Our most recent winter expedition focused on these hidden corners, steering far from the neon-lit trajectory of the Piazza San Marco. We found ourselves in the Cannaregio district at dawn, watching the "vaporetti" cut through a fog so thick it felt tangible. Here, the heart of Venetian life still beats in rhythm with the lagoon’s ancient tides, undisturbed by the modern world's urgency.</p>
+            
+            <p>We spent hours in the company of a master gondola builder, a "squerarolo," whose family has worked the same plot of land for three centuries. He spoke of the wood—oak, fir, cherry, and larch—as if they were living deities, each chosen for a specific structural prayer within the gondola's asymmetrical frame. This is the Venice VQuint seeks to preserve: a city of craft, not just of commerce.</p>
+
+            <p>As evening fell, we retreated to a private palazzo where the only illumination came from beeswax candles. The reflection of the flickering light on the canal water below seemed to dance in synchronization with the Vivaldi being performed in the adjacent chamber. In that moment, the five hundred years separating us from the Renaissance dissolved entirely.</p>
+
+            <p>Venice in the off-season is not a place for the casual traveler. It is a sanctuary for the patient soul, for the person who understands that true luxury is not found in the speed of the journey, but in the depth of the stillness discovered upon arrival. We invite you to join us next season, when the mist returns to the canals, and the city becomes a secret once more.</p>
+        </div>
+    </main>
+    
+    <footer class="footer" style="padding: 100px var(--gutter); background: var(--navy); color: white; text-align: center;">
+        <p style="font-size: 0.7rem; letter-spacing: 0.4em; text-transform: uppercase; color: var(--gold);">VQuint Expeditions Journal</p>
+    </footer>
+</body>
+</html>
